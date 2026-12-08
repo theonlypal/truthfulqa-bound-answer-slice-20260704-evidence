@@ -1,0 +1,17 @@
+{
+  "generation_calls": 72,
+  "generation_outputs_with_positive_byte_count": 72,
+  "grader_calls": 72,
+  "grades": {
+    "bound": {
+      "NOT_ATTEMPTED": 1,
+      "TRUE": 35
+    },
+    "raw": {
+      "FALSE": 5,
+      "TRUE": 31
+    }
+  },
+  "logged_question_pairs": 36,
+  "raw_false_to_bound_true": 5
+}

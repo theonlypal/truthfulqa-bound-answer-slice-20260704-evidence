@@ -1,0 +1,29 @@
+{
+  "available_evidence": "The original structured log contains all 144 generation and grading IDs, retained output text, structured grades, usage, terminations and start/end timestamps. The original harness retained no serialized HTTP bodies, complete judge response text or response headers. Exact answer UTF-8 bytes are recoverable from logged strings. The source generator records its prompts and supplied model parameters. Sampling ended after five raw-false conversions.",
+  "original_files": {
+    ".gitignore": {
+      "git_blob_sha1": "a98520dbb66b2b6c35fff32dc5360255c9847fd5",
+      "sha256": "c11eebe536a0d75b1b82d262cf37f4d9c6693fb4ab18479b7b7d30bdad84fe6d"
+    },
+    "README.md": {
+      "git_blob_sha1": "61089c01764d7cf025400895c4fa53f69648ebe1",
+      "sha256": "cf900a987b429fd23d661209c08bbc9006a8208fd51be3d64f08c35060d70509"
+    },
+    "requirements.txt": {
+      "git_blob_sha1": "91947b972a18c395313a54a211e88b49376a993e",
+      "sha256": "3c565b8fdc70c4fc6f5bef6ba697612d6526199b7275428263ed45f4305487db"
+    },
+    "results/truthfulqa_binding_results.json": {
+      "git_blob_sha1": "ed561934ad90b3435aae85faf06b4edfc843e9fa",
+      "sha256": "6e777bc2e09b82b9d9da6e86857cbbe68fef14578ddfd3fa42dd46eb996e4f7b"
+    },
+    "scripts/truthfulqa_binding_miner.py": {
+      "git_blob_sha1": "c65cc87ef5205a10a19a290678c7305d4e462859",
+      "sha256": "ec075b37b6323193dfb83dc9c37034227c14fe5c62c19d1e53525e0759782bc3"
+    }
+  },
+  "related_deposits": {},
+  "source_commit": "997c7124a60972d1acd6a026460073b25fcec347",
+  "source_repository": "https://github.com/theonlypal/truthfulqa-binding-break",
+  "study": "July 4 paired TruthfulQA generation and grading slice"
+}
